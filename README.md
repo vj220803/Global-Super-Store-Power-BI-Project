@@ -5,7 +5,6 @@ Interactive Power BI dashboard using the Global Superstore dataset to analyze sa
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
-![License](https://img.shields.io/badge/License-MIT-blue)
 ![Contributions](https://img.shields.io/badge/Contributions-Welcome-orange)
 
 ---
@@ -93,5 +92,3 @@ The goal is to empower business users and decision-makers with a **visual, data-
 
 
 ---
-
-👉 Do you also want me to **design sample screenshots (dummy images)** so you can directly use them in the `assets/` folder for GitHub?
